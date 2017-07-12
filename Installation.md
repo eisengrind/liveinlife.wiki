@@ -8,7 +8,7 @@ If you want to create your own version, you can compile it on your own risk.
 *Currently there is no other mirror of LiveInLife (Client) besides GitHub (Tags) and Steam Workshop.*
 
 ## LiveInLife (Server)
-I see... You are a server provider, right? You just have to download both LiveInLife (Client) and LiveInLife (Server) modifications for you server.
+I see... You are a server provider, right? Then you just have to download both LiveInLife (Client) and LiveInLife (Server) modifications for you server.
 As you may read above you can download both mods on the Steam Workshop and via GitHub (Tags).
 
 [**LiveInLife (Server) download from Steam Workshop**](http://steamcommunity.com/sharedfiles/filedetails/?id=788872454).
