@@ -1,7 +1,7 @@
 # Installation
 
 ## LiveInLife (Client)
-If you want to use the newest recommended **LiveInLife (Client)** modification, you can simply download and use the mod on the [**LiveInLife (Client) download from Steam Workshop**](http://steamcommunity.com/sharedfiles/filedetails/?id=788872094).
+If you want to use the newest recommended **LiveInLife (Client)** modification, you can simply download and use [**LiveInLife (Client) from Steam Workshop**](http://steamcommunity.com/sharedfiles/filedetails/?id=788872094).
 
 If you want to create your own version, you can compile it on your own risk.
 
