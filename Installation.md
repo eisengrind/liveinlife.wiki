@@ -5,7 +5,7 @@ If you want to use the newest recommended **LiveInLife (Client)** modification, 
 
 If you want to create your own version, you can compile it on your own risk.
 
-*Currently there is no other mirror of LiveInLife (Client) besides GitHub (Tags) and Steam Workshop*
+*Currently there is no other mirror of LiveInLife (Client) besides GitHub (Tags) and Steam Workshop.*
 
 ## LiveInLife (Server)
 I see... You are a server provider, right? You just have to download both LiveInLife (Client) and LiveInLife (Server) modifications for you server.
