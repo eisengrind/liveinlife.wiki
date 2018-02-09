@@ -1,1 +1,1 @@
-* [Config Reference](ConfigReference.md)
+* [Config Reference](ConfigReference)

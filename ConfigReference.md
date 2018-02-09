@@ -1,3 +1,3 @@
 
 Current config documentation:
-* [CfgMaster](CfgMaster.md)
+* [CfgMaster](CfgMaster)
