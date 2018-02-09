@@ -1,1 +1,1 @@
-* [Config Reference](ConfigReference)
+* [Config Reference](Config Reference)

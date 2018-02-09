@@ -1,5 +1,3 @@
-# CfgMaster
-
 Property | Datatype | Description
 --- | --- | ---
 `firstspawnInit` | `STRING` | The script to execute when a player spawns the first time.
